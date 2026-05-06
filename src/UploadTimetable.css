@@ -1,0 +1,155 @@
+/* ===================== */
+/* PAGE BACKGROUND */
+/* ===================== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6fb;
+}
+
+/* ===================== */
+/* HERO SECTION */
+/* ===================== */
+.hero-section {
+  background: linear-gradient(135deg, #3a4a77, #1f2c47);
+  color: white;
+  text-align: center;
+  padding: 90px 20px 120px;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===================== */
+/* MAIN CONTAINER */
+/* ===================== */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px; /* pulls card up into hero */
+  padding-bottom: 60px;
+}
+
+/* ===================== */
+/* CARD */
+/* ===================== */
+.card {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  text-align: center;
+}
+
+/* ===================== */
+/* FILE INPUT */
+/* ===================== */
+input[type="file"] {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* BUTTONS */
+/* ===================== */
+button {
+  width: 100%;
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #0f172a;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  transform: translateY(-2px);
+}
+
+/* ===================== */
+/* SAVE BUTTON */
+/* ===================== */
+.save-btn {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+}
+
+.save-btn:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+}
+
+/* ===================== */
+/* ERASE BUTTON */
+/* ===================== */
+.erase-btn {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+}
+
+.erase-btn:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+}
+
+/* ===================== */
+/* RESULTS */
+/* ===================== */
+.results {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+}
+
+.results p {
+  margin: 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .card {
+    margin: 0 15px;
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section p {
+    font-size: 0.9rem;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

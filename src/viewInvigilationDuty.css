@@ -1,0 +1,179 @@
+/* ===================== */
+/* PAGE CONTAINER */
+/* ===================== */
+.faculty-page-container-fixed {
+  min-height: 100vh;
+  background: #f4f6fb;
+  font-family: "Segoe UI", sans-serif;
+  padding-top: 40px;
+}
+
+/* ===================== */
+/* HERO SECTION */
+/* ===================== */
+.faculty-hero-fixed {
+  background: linear-gradient(135deg, #3a4a77, #1f2c47);
+  color: white;
+  text-align: center;
+  padding: 80px 20px 80px;
+}
+
+.faculty-hero-fixed h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.faculty-hero-fixed p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===================== */
+/* PROFILE CARD */
+/* ===================== */
+.profile-card-fixed {
+  max-width: 800px;
+  margin: 60px auto 40px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  padding: 40px 40px 45px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect only changes shadow & transform, not background/text */
+.profile-card-fixed:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 35px rgba(0,0,0,0.2);
+  background: white;
+}
+
+/* ===================== */
+/* TITLE */
+/* ===================== */
+.profile-title-fixed {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2c47;
+  margin-bottom: 30px;
+}
+
+/* ===================== */
+/* BACK BUTTON */
+/* ===================== */
+.back-btn-fixed {
+  display: block;
+  margin: 0 auto 30px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+}
+
+.back-btn-fixed:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+/* ===================== */
+/* PROFILE TABLE FIXED */
+/* ===================== */
+.faculty-table-fixed {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 35px;
+}
+
+/* Alternate row colors */
+.faculty-table-fixed tr:nth-child(even) {
+  background: #f2f4fa;
+}
+
+/* Hover row background only, no text color change */
+.faculty-table-fixed tr:hover {
+  background: #e1e6ff;
+}
+
+/* Force text color to stay same inside table cells */
+.faculty-table-fixed td,
+.faculty-table-fixed th,
+.faculty-table-fixed tr:hover td {
+  color: #1f2c47 !important;
+  transition: none !important;
+}
+
+.faculty-table-fixed td {
+  padding: 14px 18px;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.faculty-table-fixed td:first-child {
+  font-weight: 600;
+  width: 40%;
+}
+
+.faculty-table-fixed tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===================== */
+/* LOADING TEXT */
+/* ===================== */
+.loading-fixed {
+  text-align: center;
+  margin-top: 150px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2c47;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+@media (max-width: 768px) {
+  .faculty-hero-fixed h1 {
+    font-size: 2.2rem;
+  }
+
+  .profile-card-fixed {
+    padding: 25px 20px;
+    margin: 40px 15px 30px;
+  }
+
+  .profile-title-fixed {
+    font-size: 1.6rem;
+  }
+
+  .faculty-table-fixed td {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .back-btn-fixed {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .faculty-hero-fixed h1 {
+    font-size: 1.8rem;
+  }
+
+  .profile-title-fixed {
+    font-size: 1.4rem;
+  }
+}

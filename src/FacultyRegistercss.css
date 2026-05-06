@@ -1,0 +1,162 @@
+/* ===================== */
+/* Page Container */
+/* ===================== */
+
+.add-faculty-container{
+  min-height:100vh;
+  background:#f4f6fb;
+  font-family:"Segoe UI",sans-serif;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+
+/* ===================== */
+/* Header Section */
+/* ===================== */
+
+.add-faculty-header{
+  width:100%;
+  background:linear-gradient(135deg,#3a4a77,#1f2c47);
+  color:white;
+  text-align:center;
+  padding:70px 20px 90px 20px;
+}
+
+.add-faculty-header h2{
+  font-size:40px;
+  font-weight:800;
+  margin-bottom:10px;
+  color: white;
+}
+
+.add-faculty-header p{
+  font-size:16px;
+  opacity:0.9;
+}
+
+
+/* ===================== */
+/* Card */
+/* ===================== */
+
+.add-faculty-card{
+  width:520px;
+  max-width:92%;
+  background:white;
+  margin-top:40px;
+  border-radius:16px;
+  box-shadow:0 20px 45px rgba(0,0,0,0.12);
+  padding:40px;
+}
+
+
+/* ===================== */
+/* Form */
+/* ===================== */
+
+.add-faculty-form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+
+/* ===================== */
+/* Field */
+/* ===================== */
+
+.add-faculty-field{
+  display:flex;
+  flex-direction:column;
+}
+
+
+/* ===================== */
+/* Labels */
+/* ===================== */
+
+.add-faculty-field label{
+  font-weight:600;
+  margin-bottom:6px;
+  color:#1f2937;
+  font-size:14px;
+}
+
+
+/* ===================== */
+/* Inputs */
+/* ===================== */
+
+.add-faculty-field input,
+.add-faculty-field select{
+  padding:12px 14px;
+  border-radius:8px;
+  border:1px solid #d1d5db;
+  font-size:14px;
+  transition:all 0.2s ease;
+  background:white;
+}
+
+
+/* focus effect */
+
+.add-faculty-field input:focus,
+.add-faculty-field select:focus{
+  outline:none;
+  border-color:#2563eb;
+  box-shadow:0 0 0 3px rgba(37,99,235,0.15);
+}
+
+
+/* ===================== */
+/* Button */
+/* ===================== */
+
+.add-faculty-btn{
+  margin-top:10px;
+  padding:14px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all 0.25s ease;
+}
+
+.add-faculty-btn:hover{
+  background:#1d4ed8;
+  transform:translateY(-1px);
+}
+
+
+/* ===================== */
+/* Message */
+/* ===================== */
+
+.message{
+  text-align:center;
+  margin-top:15px;
+  font-weight:600;
+  color:#dc2626;
+}
+
+
+/* ===================== */
+/* Mobile */
+/* ===================== */
+
+@media(max-width:600px){
+
+  .add-faculty-header h2{
+    font-size:30px;
+  }
+
+  .add-faculty-card{
+    padding:28px;
+  }
+
+}

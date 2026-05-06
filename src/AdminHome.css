@@ -1,0 +1,212 @@
+/* ===================== */
+/* ADMIN HOME */
+/* ===================== */
+.admin-home {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+/* ===================== */
+/* NAVBAR */
+/* ===================== */
+.admin-navbar {
+  display: flex;
+  justify-content: space-between; /* logo left, logout right */
+  align-items: center;
+  background: linear-gradient(135deg, #1f2c47, #3a4a77);
+  padding: 15px 50px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-logo-img {
+  width: 48px;
+}
+
+.admin-logo-text {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: white;
+}
+
+/* ===================== */
+/* LOGOUT BUTTON - SMALL FIXED */
+/* ===================== */
+/* ===================== */
+/* LOGOUT BUTTON - INCREASED SIZE */
+/* ===================== */
+.admin-logout-btn {
+  padding: 8px 18px;         /* slightly larger padding */
+  font-size: 1rem;           /* bigger text */
+  font-weight: 600;          /* slightly bolder */
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;        /* slightly rounder corners */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+
+  width: auto;                /* button width fits content */
+  display: inline-block;      /* prevent stretching */
+  text-align: center;
+  flex: 0 0 auto;             /* no flex grow */
+}
+
+.admin-logout-btn:hover {
+  background-color: #dc2626;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.admin-logout-btn:active {
+  transform: scale(0.95);
+}
+/* ===================== */
+/* BUTTONS (FEATURE CARDS) */
+/* ===================== */
+.card-btn {
+  padding: 10px 26px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-btn:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+}
+
+/* ===================== */
+/* HERO SECTION */
+/* ===================== */
+.admin-hero {
+  background: linear-gradient(135deg, #3a4a77, #1f2c47);
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.admin-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.admin-hero p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.9;
+}
+
+.admin-nav-buttons{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.download-btn{
+  padding:8px 16px;
+  border:none;
+  border-radius:6px;
+  background:#38bdf8;
+  color:#0f172a;
+  font-size:14px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.download-btn:hover{
+  background:#0ea5e9;
+}
+
+/* ===================== */
+/* FEATURES SECTION */
+/* ===================== */
+.admin-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 60px 50px;
+}
+
+.admin-feature-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border-top: 5px solid #3a4a77;
+}
+
+.admin-feature-card h2 {
+  color: #1f2c47;
+  margin-bottom: 12px;
+}
+
+.admin-feature-card p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+.admin-footer {
+  text-align: center;
+  padding: 18px;
+  background: #1f2c47;
+  color: #ddd;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* ===================== */
+/* RESPONSIVE STYLES */
+/* ===================== */
+@media (max-width: 768px) {
+  .admin-navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 20px;
+  }
+
+  .admin-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .admin-features {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .card-btn {
+    font-size: 0.85rem;
+    padding: 8px 20px;
+  }
+
+  .admin-logout-btn {
+    font-size: 0.7rem;
+    padding: 3px 8px;       /* small compact button */
+  }
+}

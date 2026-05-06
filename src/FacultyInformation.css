@@ -1,0 +1,168 @@
+/* ===================== */
+/* PAGE CONTAINER */
+/* ===================== */
+.faculty-page-container {
+  min-height: 100vh;
+  background: #f4f6fb;
+  font-family: "Segoe UI", sans-serif;
+  padding-top: 40px;
+}
+
+/* ===================== */
+/* HERO SECTION */
+/* ===================== */
+.faculty-hero {
+  background: linear-gradient(135deg, #3a4a77, #1f2c47);
+  color: white;
+  text-align: center;
+  padding: 80px 20px 80px;
+}
+
+.faculty-hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color:white;
+}
+
+.faculty-hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===================== */
+/* PROFILE CARD */
+/* ===================== */
+.profile-card {
+  max-width: 800px;
+  margin: 60px auto 40px;   /* ✅ moved downward (no negative margin) */
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  padding: 40px 40px 45px;
+  transition: all 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 35px rgba(0,0,0,0.2);
+}
+
+/* ===================== */
+/* TITLE */
+/* ===================== */
+.profile-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2c47;
+  margin-bottom: 30px;
+}
+
+/* ===================== */
+/* BACK BUTTON */
+/* ===================== */
+.back-btn {
+  display: block;
+  margin: 0 auto 30px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+/* ===================== */
+/* PROFILE TABLE */
+/* ===================== */
+.faculty-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 35px;   /* ✅ table moved downward */
+}
+
+.faculty-table tr:nth-child(even) {
+  background: #f2f4fa;
+}
+
+.faculty-table tr:hover {
+  background: #e1e6ff;
+}
+
+.faculty-table td {
+  padding: 14px 18px;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.faculty-table td:first-child {
+  font-weight: 600;
+  color: #1f2c47;
+  width: 40%;
+}
+
+.faculty-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===================== */
+/* LOADING TEXT */
+/* ===================== */
+.loading {
+  text-align: center;
+  margin-top: 150px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2c47;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+@media (max-width: 768px) {
+  .faculty-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .profile-card {
+    padding: 25px 20px;
+    margin: 40px 15px 30px;
+  }
+
+  .profile-title {
+    font-size: 1.6rem;
+  }
+
+  .faculty-table td {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .back-btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .faculty-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .profile-title {
+    font-size: 1.4rem;
+  }
+}

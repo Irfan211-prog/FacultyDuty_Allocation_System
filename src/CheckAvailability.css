@@ -1,0 +1,88 @@
+/* Container */
+.availability-container {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6fb;
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+/* Hero Section */
+.availability-hero {
+  background: linear-gradient(135deg, #3a4a77, #1f2c47);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.availability-hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.availability-hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Loading text */
+.loading-text {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Table Card */
+.availability-table-card {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  overflow-x: auto;
+  padding: 20px;
+}
+
+/* Table */
+.availability-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.availability-table th,
+.availability-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.availability-table th {
+  background: #3a4a77;
+  color: white;
+  font-weight: 600;
+}
+
+.availability-table tr:hover {
+  background: #f1f5f9;
+}
+
+.availability-table td {
+  color: #1f2c47;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .availability-hero h1 {
+    font-size: 2rem;
+  }
+
+  .availability-hero p {
+    font-size: 0.95rem;
+  }
+
+  .availability-table th,
+  .availability-table td {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,194 @@
+/* ===================== */
+/* Container */
+/* ===================== */
+.allocate-container {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6fb;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+/* ===================== */
+/* Header Section (Top like image) */
+/* ===================== */
+.allocate-header {
+  background: linear-gradient(135deg, #3a4a77, #1f2c47);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.allocate-header h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: 800;
+  color: white;
+}
+
+.allocate-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===================== */
+/* Card */
+/* ===================== */
+.allocate-card {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ===================== */
+/* Labels */
+/* ===================== */
+.allocate-card label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #1f2c47;
+  font-size: 15px;
+}
+
+/* ===================== */
+/* Inputs */
+/* ===================== */
+.allocate-card select,
+.allocate-card input {
+  margin-top: 6px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.allocate-card select:focus,
+.allocate-card input:focus {
+  outline: none;
+  border-color: #3a4a77;
+  box-shadow: 0 0 6px rgba(58,74,119,0.4);
+}
+
+/* ===================== */
+/* Button */
+/* ===================== */
+.allocate-card button {
+  margin-top: 15px;
+  align-self: center;
+  padding: 14px 36px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+}
+
+.allocate-card button:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.allocate-card button:active {
+  transform: scale(0.96);
+}
+
+/* ===================== */
+/* Message */
+/* ===================== */
+.message {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* ===================== */
+/* Subtitle */
+/* ===================== */
+.allocate-container h3 {
+  text-align: center;
+  margin-top: 30px;
+  color: #1f2c47;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+/* ===================== */
+/* Table */
+/* ===================== */
+.faculty-table {
+  margin: 30px auto;
+  width: 90%;
+  max-width: 900px;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.faculty-table thead {
+  background: linear-gradient(135deg, #3a4a77, #1f2c47);
+  color: white;
+}
+
+.faculty-table th,
+.faculty-table td {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.faculty-table tr:nth-child(even) {
+  background: #f2f4fa;
+}
+
+.faculty-table tr:hover {
+  background:#1f2c47;
+}
+
+/* ===================== */
+/* Responsive */
+/* ===================== */
+@media (max-width: 768px) {
+  .allocate-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .allocate-card {
+    padding: 25px 20px;
+  }
+
+  .allocate-card button {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .allocate-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .allocate-header p {
+    font-size: 0.9rem;
+  }
+
+  .allocate-card button {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,138 @@
+/* ===================== */
+/* FACULTY HOME */
+/* ===================== */
+.faculty-home {
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+.faculty-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #3a4a77;
+    padding: 15px 50px;
+    color: white;
+}
+
+.faculty-navbar .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.faculty-navbar .logo-img {
+    width: 50px;
+}
+
+/* Hero */
+.hero-section {
+    background: linear-gradient(135deg, #1f2c47, #3a4a77);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+}
+
+/* ===================== */
+/* FACULTY FEATURES */
+/* ===================== */
+.faculty-features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 60px 20px;
+    background: #f0f2f5;
+}
+
+.faculty-feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* spacing between heading, paragraph, button */
+    background: #1e3a8a;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.faculty-feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.faculty-feature-card h2 {
+    color: white;
+    margin: 0; /* margin handled by gap */
+}
+
+.faculty-feature-card p {
+    color: #e5e7eb;
+    margin: 0;
+}
+
+/* ===================== */
+/* CARD BUTTON DESIGN */
+/* ===================== */
+.faculty-feature-card button {
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.faculty-feature-card button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+.faculty-feature-card button:active {
+    background: #0284c7;
+}
+
+/* Footer */
+.faculty-footer {
+    text-align: center;
+    padding: 25px;
+    background: #1f2c47;
+    color: white;
+}
+
+/* ===================== */
+/* NAVBAR LOGOUT BUTTON */
+/* ===================== */
+.logout-btn {
+    padding: 8px 22px;
+    border: none;
+    border-radius: 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: #0ea5e9;
+    transform: scale(1.1);
+}
+
+.logout-btn:active {
+    background: #0284c7;
+}

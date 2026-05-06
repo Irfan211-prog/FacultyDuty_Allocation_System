@@ -1,0 +1,119 @@
+/* Full page */
+.allocation-page {
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fb;
+}
+
+/* HERO */
+.allocation-hero {
+  background: linear-gradient(135deg, #1f2c47, #3a4a77);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.allocation-hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.allocation-hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* CARD */
+.allocation-card {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  padding: 30px;
+  overflow-x: auto;
+}
+
+/* TABLE */
+.allocation-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.allocation-card th {
+  background: #2563eb;
+  color: white;
+  padding: 14px;
+  text-align: center;
+}
+
+.allocation-card td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+/* DONE BUTTON */
+.done-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #10b981, #34d399);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 16px; /* space between Done and Delete */
+  transition: all 0.2s ease;
+}
+
+.done-btn:hover {
+  background: linear-gradient(135deg, #047857, #059669);
+  transform: translateY(-2px);
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #ef4444, #f87171);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: linear-gradient(135deg, #b91c1c, #ef4444);
+  transform: translateY(-2px);
+}
+
+/* Ensure buttons stay inline and aligned */
+.allocation-card td button {
+  display: inline-block;
+  vertical-align: middle;
+  margin-bottom: 5px; /* space if buttons wrap */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .allocation-hero h1 {
+    font-size: 2rem;
+  }
+
+  .allocation-card {
+    margin: 20px 15px;
+    padding: 20px;
+  }
+
+  .done-btn, .delete-btn {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    margin-right: 12px; /* maintain spacing on mobile */
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+}
